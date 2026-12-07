@@ -1,0 +1,17 @@
+# Môi trường ảo và công cụ cục bộ
+.venv/
+venv/
+.tools/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cấu hình IDE cá nhân
+.vscode/
+.idea/
+
+# Ảnh cá nhân (bỏ comment 2 dòng dưới nếu bạn KHÔNG muốn đẩy ảnh cá nhân lên Git)
+# *.jpg
+# *.jfif
